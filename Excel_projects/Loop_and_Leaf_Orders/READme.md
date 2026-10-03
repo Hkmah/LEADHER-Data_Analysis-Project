@@ -56,7 +56,7 @@ The final dashboard presents the key findings in a one-page format designed for 
 
 ### Dashboard Preview
 
-![Loop & Leaf Investor Dashboard](images/dashboard.png)
+![Loop & Leaf Investor Dashboard](Images/Dashboard.png)
 
 ## Key Findings
 
