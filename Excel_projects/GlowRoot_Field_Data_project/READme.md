@@ -90,9 +90,9 @@ An **Area slicer** was connected to the PivotTables and PivotCharts so that the 
 
 ## Dashboard Preview
 
-![GlowRoot Naturals Field Activation Performance Dashboard](images/dashboard.png)
+![GlowRoot Naturals Field Activation Performance Dashboard](Images/Dashboard.png)
 
 ## Project Files
 
 * `GlowRoot-Naturals-Data.xlsx` — completed Excel analysis and dashboard
-* `images/dashboard.png` — dashboard preview
+* `Images/Dashboard.png` — dashboard preview
