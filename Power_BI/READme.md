@@ -109,11 +109,11 @@ DAX time intelligence functions, including CALCULATE, SAMEPERIODLASTYEAR and DAT
 
 ### Overview
 
-![TacoGo Overview Dashboard](Dashboard_Screenshots/Overview.png)
+![TacoGo Overview Dashboard](Overview.png)
 
 ### More Insights
 
-![TacoGo More Insights Dashboard](Dashboard_Screenshots/More_Insights.png)
+![TacoGo More Insights Dashboard](More_Insights.png)
 
 ## Key Performance Insights
 
