@@ -85,6 +85,7 @@ Identifies vacant job roles and evaluates the distribution of employees across d
 
 - `Orion.sql` – SQL script containing the database schema and solutions to the ten business questions.
 - `Dataset/` – Folder containing the four CSV datasets used for the analysis.
+- `Orion-script-result` - Folder containing the CSV result of the 10 business questions.
 
 ## Conclusion
 
