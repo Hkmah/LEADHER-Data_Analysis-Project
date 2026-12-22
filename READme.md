@@ -1,70 +1,90 @@
-# Data Analysis Portfolio
+# LeadHER Foundation – Data Analysis Projects
+
+## About the Programme
+
+This repository contains practical data analysis projects completed during the **LeadHER Foundation Data Analysis Programme**.
+
+The programme provided an opportunity to strengthen my analytical skills, work with different data analysis tools, and apply data-driven approaches to real-world business scenarios.
+
+Throughout the programme, I worked with Excel, SQL and Power BI to explore datasets, prepare and analyse data, develop visualisations, and communicate findings that can support business decision-making.
+
+This repository documents my learning journey, practical exercises, analytical processes and project deliverables.
+
+## Project Objectives
+
+The projects undertaken during the programme focused on:
+
+- Understanding and preparing raw datasets for analysis.
+- Identifying data quality issues and performing data cleaning.
+- Exploring datasets to uncover patterns and trends.
+- Using SQL to query and analyse structured data.
+- Applying Excel for data analysis and reporting.
+- Developing interactive dashboards using Power BI.
+- Translating analytical findings into meaningful business insights.
+
+## Tools & Technologies
+
+| Tool | Application |
+|---|---|
+| Microsoft Excel | Data cleaning, data transformation, PivotTables, PivotCharts and analysis. |
+| SQL | Data querying, filtering, aggregation and extracting business insights. |
+| Microsoft Power BI | Data modelling, DAX, data visualisation and interactive dashboard development. |
+| Power Query | Data transformation and preparation. |
 
 
+## Areas of Work
 
-This repository contains my data analysis projects, covering data cleaning,
+### 1. Microsoft Excel
 
-transformation, analysis, visualization, and dashboard development.
+Excel was used for data preparation, analysis and visualisation.
 
+Key activities included:
 
+- Data cleaning and preparation.
+- Identifying and handling missing or inconsistent values.
+- Using formulas and functions for data analysis.
+- Creating PivotTables to summarise data.
+- Developing PivotCharts to visualise trends and patterns.
+- Building dashboards to communicate analytical findings.
 
-## Tools \& Technologies
+### 2. SQL
 
+SQL was used to retrieve, manipulate and analyse structured data.
 
+The SQL work involved writing queries to answer business-related questions and extract meaningful information from datasets.
 
-- Microsoft Excel
+Key activities included:
 
-- Power Query
+- Writing SQL queries to retrieve relevant records.
+- Filtering and sorting data.
+- Applying aggregate functions.
+- Grouping data for summarisation.
+- Using SQL to investigate business performance.
+- Extracting query results for further analysis and documentation.
 
-- Power BI
+The repository includes SQL scripts and corresponding query outputs.
 
-- SQL
+### 3. Power BI
 
-- Python
+Power BI was used to transform analysed data into interactive dashboards and visual reports.
 
+Key activities included:
 
+- Importing and preparing datasets.
+- Transforming data using Power Query.
+- Creating data models and relationships.
+- Developing measures using DAX.
+- Designing interactive visualisations.
+- Building dashboards to communicate business performance and insights.
 
-## Repository Structure
+## Acknowledgements
 
+I am grateful to **LeadHER Foundation** for providing the opportunity to participate in the Data Analysis Programme and gain practical experience working with data analysis tools and real-world business scenarios.
 
+This repository represents my practical work, learning experience and continued development as a data analyst.
 
-### Excel
+---
 
-Contains projects involving data cleaning, analysis, visualization,
-
-and dashboard development using Microsoft Excel and Power Query.
-
-
-
-### Power BI
-
-Contains projects involving data modeling, DAX, visualization,
-
-and interactive dashboard development.
-
-
-
-### SQL
-
-Contains projects involving data querying, transformation,
-
-and analysis using SQL.
-
-
-
-### Python
-
-Contains projects involving data analysis and visualization using Python.
-
-
-
-## About
-
-
-
-I am developing my data analysis skills through practical projects,
-
-with a focus on transforming raw data into meaningful insights and
-
-communicating findings effectively.
-
+**Author:** Hikmah Oladunni
+**Programme:** LeadHER Foundation – Data Analysis Programme  
+**Tools:** Excel | Power BI | SQL
