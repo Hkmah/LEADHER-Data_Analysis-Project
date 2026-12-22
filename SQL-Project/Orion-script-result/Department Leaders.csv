@@ -1,0 +1,12 @@
+department_id,department_name,manager_name,employee_count
+50,Shipping,"Adam Fripp",45
+80,Sales,"John Russell",34
+100,Finance,"Nancy Greenberg",6
+30,Purchasing,"Den Raphaely",6
+60,IT,"Alexander Hunold",5
+90,Executive,"Steven King",3
+20,Marketing,"Michael Hartstein",2
+110,Accounting,"Shelley Higgins",2
+10,Administration,"Jennifer Whalen",1
+40,"Human Resources","Susan Mavris",1
+70,"Public Relations","Hermann Baer",1

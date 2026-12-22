@@ -1,0 +1,26 @@
+country_id,country_name,department_count
+CH,Switzerland,5
+AU,Australia,4
+IT,Italy,4
+JP,Japan,4
+US,"United States of America",4
+BE,Belgium,3
+BR,Brazil,3
+CA,Canada,3
+CN,China,3
+DE,Germany,3
+EG,Egypt,3
+HK,HongKong,3
+MX,Mexico,3
+DK,Denmark,2
+IL,Israel,2
+IN,India,2
+KW,Kuwait,2
+SG,Singapore,2
+ZW,Zimbabwe,2
+AR,Argentina,1
+FR,France,1
+NG,Nigeria,1
+NL,Netherlands,1
+UK,"United Kingdom",1
+ZM,Zambia,1

@@ -1,0 +1,28 @@
+department_id,department_name,employee_count
+50,Shipping,45
+80,Sales,34
+30,Purchasing,6
+100,Finance,6
+60,IT,5
+90,Executive,3
+20,Marketing,2
+110,Accounting,2
+10,Administration,1
+40,"Human Resources",1
+70,"Public Relations",1
+120,Treasury,0
+130,"Corporate Tax",0
+140,"Control And Credit",0
+150,"Shareholder Services",0
+160,Benefits,0
+170,Manufacturing,0
+180,Construction,0
+190,Contracting,0
+200,Operations,0
+210,"IT Support",0
+220,NOC,0
+230,"IT Helpdesk",0
+240,"Government Sales",0
+250,"Retail Sales",0
+260,Recruiting,0
+270,Payroll,0
