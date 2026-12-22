@@ -168,9 +168,7 @@ The workflow provides a way to distribute performance updates regularly without 
 
 - Power BI dashboard (.pbix).
 - Two dashboard page screenshots.
-- DAX measures documentation.
 - Power Automate workflow evidence.
-- Weekly performance report.
 
 ## Key Learning Outcomes
 
